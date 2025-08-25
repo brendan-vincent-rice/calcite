@@ -5,7 +5,19 @@
       "Bash(npm init:*)",
       "Bash(npm install:*)",
       "Bash(npx storybook@latest init:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "WebFetch(domain:developers.arcgis.com)",
+      "Bash(npm run storybook:*)",
+      "Bash(pkill:*)",
+      "Bash(npx tsc:*)",
+      "Bash(mv:*)",
+      "Bash(for file in *.stories.ts)",
+      "Bash(do mv \"$file\" \"$file%.ts.tsx\")",
+      "Bash(done)",
+      "Bash(find:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run:*)"
     ],
     "deny": [],
     "ask": []
